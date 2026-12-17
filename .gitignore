@@ -1,0 +1,9 @@
+# Puzzle inputs (Advent of Code asks us not to share these)
+puzzle_input.txt
+
+# Python caches
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
